@@ -28,7 +28,7 @@ dependencies = [
   "boto3==1.42.0",      # Core dependency for AWS services
   "jsonschema>=4.25.1",
   "pydantic>=2.12.0",
-  "deepdiff>=6.0.0",
+  "deepdiff>=9.0.0",
   "PyYAML>=6.0.0",      # Required for YAML configuration parsing
 ]
 readme = "README.md"
@@ -51,11 +51,11 @@ dev = [
 ]
 
 # Image handling dependencies
-image = ["Pillow==11.2.1"]
+image = ["Pillow==12.2.0"]
 
 # OCR module dependencies
 ocr = [
-  "Pillow==11.2.1",
+  "Pillow==12.2.0",
   "PyMuPDF==1.25.5",
   "amazon-textract-textractor[pandas]==1.9.2",
   "numpy==1.26.4",
@@ -66,17 +66,17 @@ ocr = [
 
 # Classification module dependencies
 classification = [
-  "Pillow==11.2.1", # For image handling
+  "Pillow==12.2.0", # For image handling
 ]
 
 # Extraction module dependencies
 extraction = [
-  "Pillow==11.2.1",  # For image handling
+  "Pillow==12.2.0",  # For image handling
 ]
 
 # Assessment module dependencies
 assessment = [
-  "Pillow==11.2.1",               # For image handling
+  "Pillow==12.2.0",               # For image handling
   "aws-lambda-powertools>=3.2.0", # Structured logging and observability
 ]
 
@@ -101,7 +101,7 @@ reporting = [
 ]
 
 # Appsync module dependencies
-appsync = ["requests==2.32.4"]
+appsync = ["requests==2.33.0"]
 
 # Agents module dependencies
 agents = [
@@ -112,7 +112,7 @@ agents = [
 
 # Code intelligence module dependencies
 code_intel = [
-    "requests==2.32.4",
+    "requests==2.33.0",
     "strands-agents==1.14.0",
     "strands-agents-tools==0.2.13",
     "bedrock-agentcore>=0.1.1",
@@ -124,7 +124,7 @@ code_intel = [
 # Document service factory dependencies (includes both appsync and dynamodb support)
 # This includes all dependencies needed for both backends
 docs_service = [
-  "requests==2.32.4", # Required for appsync module (dynamodb only needs boto3 which is core)
+  "requests==2.33.0", # Required for appsync module (dynamodb only needs boto3 which is core)
   "aws-xray-sdk>=2.14.0", # Required for X-Ray tracing
 ]
 
@@ -133,13 +133,13 @@ test = [
   "pytest>=7.4.0",
   "pytest-cov>=4.1.0",
   "pytest-xdist>=3.3.1",            # For parallel test execution
-  "requests (>=2.32.3,<3.0.0)",
+  "requests (>=2.33.0,<3.0.0)",
   "pyarrow==20.0.0",
   "PyYAML==6.0.2",
   "openpyxl==3.1.5",
   "python-docx==1.2.0",
   "moto[s3]==5.1.8",                # For mocking AWS services in tests
-  "Pillow==11.2.1",                 # Required for image processing in assessment tests
+  "Pillow==12.2.0",                 # Required for image processing in assessment tests
   "rich>=13.0.0",                   # Required for publish tests
   "idp_common[agentic-extraction]", # Required for agentic_idp tests
   # "s3fs==2023.12.2",  # Required for criteria validation tests - disabled till we fix package dependencies
@@ -147,7 +147,7 @@ test = [
   "pytest-asyncio>=1.1.0",
   "typer>=0.19.2",
   "ruff>=0.14.0",
-  "deepdiff>=6.0.0",                    # Required for BDA blueprint service tests
+  "deepdiff>=9.0.0",                    # Required for BDA blueprint service tests
   "datamodel-code-generator>=0.25.0",   # Required for schema/pydantic generator tests
   "mypy-boto3-bedrock-runtime>=1.39.0", # Required for bedrock_utils tests
   # Evaluation module dependencies (from evaluation group)
@@ -162,13 +162,13 @@ test = [
 all = [
   "stickler-eval==0.1.4",
   "genson==1.3.0",
-  "Pillow==11.2.1",
+  "Pillow==12.2.0",
   "PyMuPDF==1.25.5",
   "amazon-textract-textractor[pandas]==1.9.2",
   "munkres>=1.1.4",
   "numpy==1.26.4",
   "pandas==2.2.3",
-  "requests==2.32.4",
+  "requests==2.33.0",
   "pyarrow==20.0.0",
   "openpyxl==3.1.5",
   "python-docx==1.2.0",

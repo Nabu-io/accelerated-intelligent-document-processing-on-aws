@@ -26,11 +26,11 @@ extras_require = {
     ],
     # Image handling dependencies
     "image": [
-        "Pillow==11.2.1",
+        "Pillow==12.2.0",
     ],
     # OCR module dependencies
     "ocr": [
-        "Pillow==11.2.1",
+        "Pillow==12.2.0",
         "PyMuPDF==1.25.5",
         "amazon-textract-textractor[pandas]==1.9.2",
         "numpy==1.26.4",
@@ -40,15 +40,15 @@ extras_require = {
     ],
     # Classification module dependencies
     "classification": [
-        "Pillow==11.2.1",  # For image handling
+        "Pillow==12.2.0",  # For image handling
     ],
     # Extraction module dependencies
     "extraction": [
-        "Pillow==11.2.1",  # For image handling
+        "Pillow==12.2.0",  # For image handling
     ],
     # Assessment module dependencies
     "assessment": [
-        "Pillow==11.2.1",  # For image handling
+        "Pillow==12.2.0",  # For image handling
     ],
     # Evaluation module dependencies
     "evaluation": [
@@ -63,11 +63,11 @@ extras_require = {
     ],
     # Appsync module dependencies
     "appsync": [
-        "requests==2.32.4",
+        "requests==2.33.0",
     ],
     # Document service factory dependencies (includes both appsync and dynamodb support)
     "docs_service": [
-        "requests==2.32.4",
+        "requests==2.33.0",
         "aws-xray-sdk>=2.14.0",
     ],
     # Testing dependencies
@@ -98,13 +98,13 @@ extras_require = {
     "all": [
         "stickler-eval==0.1.4",
         "genson==1.3.0",
-        "Pillow==11.2.1",
+        "Pillow==12.2.0",
         "PyMuPDF==1.25.5",
         "amazon-textract-textractor[pandas]==1.9.2",
         "munkres>=1.1.4",
         "numpy==1.26.4",
         "pandas==2.2.3",
-        "requests==2.32.4",
+        "requests==2.33.0",
         "pyarrow==20.0.0",
         "openpyxl==3.1.5",
         "python-docx==1.2.0",
